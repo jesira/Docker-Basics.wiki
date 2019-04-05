@@ -1,8 +1,8 @@
 1.docker images
-  _list out all the images of the system _
+> list out all the images of the system
 
 2.docker images --help
-  _usage of docker images command_
+> usage of docker images command
 
 3.docker pull <image-name>
-  _pull image from dockerhub_
+> pull image from dockerhub
