@@ -9,7 +9,7 @@
 2.docker images
 > list out all the images of the system
 
-3.docker pull <image-name>
+3.docker pull **image-name**
 > pull image from dockerhub
 
 4.docker pull **image-name** : **tagname**
