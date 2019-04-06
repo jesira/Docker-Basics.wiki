@@ -9,8 +9,24 @@
 2.docker images
 > list out all the images of the system
 
-3.docker pull **image-name**    
+3.docker images -q
+> list out all the image ids of the system
+
+4.docker pull **image-name**    
 > pull image from dockerhub
 
-4.docker pull **image-name** : **tagname**
+5.docker pull **image-name** : **tagname**
 > pull image from dockerhub with tagname. i.e: version or anything that is specified
+
+6.
+
+
+
+
+
+
+
+
+
+
+
