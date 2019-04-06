@@ -1,5 +1,6 @@
 ### :100: Images are the templates used to create docker containers.
 ## the commands are written on the image to create that container
+### :100: Images are layered file systems
 ### :100: Container is a running instance of an image
 ### :100: Images are stored in a registry. i.e: dockerhub 
 
@@ -40,8 +41,14 @@
 ### Open another terminal and write docker ps to see the running containers
 
 11.docker rmi **image-name**
+>to remove an existing image
 
 12.docker rmi -f **image-name**
+>to force remove an existing image
+
+12.docker inspect **image-name|id**
+>to get all the information of the image
+
 
 
 
