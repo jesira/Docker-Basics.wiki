@@ -76,6 +76,11 @@
 
 -a = all , -f = filter , -q = quiet.
 
+***
+:+1: **run** runs an image and creates a new container 
+:+1: **start** starts a specific container.
+
+
 
 
 
