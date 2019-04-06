@@ -31,6 +31,7 @@
 > pull image from dockerhub with tagname. i.e: version or anything that is specified
 
 10.docker run **image-name**
+> by running an image we create a container out of an image
 
 11.docker rmi **image-name**
 
