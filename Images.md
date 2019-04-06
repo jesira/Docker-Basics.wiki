@@ -12,5 +12,5 @@
 3.docker pull <image-name>
 > pull image from dockerhub
 
-4.docker pull <image-name> : <tagname>
+4.docker pull **image-name** : **tagname**
 > pull image from dockerhub with tagname. i.e: version or anything that is specified
