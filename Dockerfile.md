@@ -1,13 +1,11 @@
-1. What is Dockerfile
-2. How to create Dockerfile
-3. How to build image from Dockerfile
-4. Basic Commands
+# Dockerfile : 
+## :100:  A text file with instructions to build image
+## :100: Automation of Docker Image Creation
 
-TIPS & TRICKS
+### How to create Dockerfile and How to build image from Dockerfile
 
-Dockerfile : 
-A text file with instructions to build image
-Automation of Docker Image Creation
+
+
 
 FROM
 RUN
