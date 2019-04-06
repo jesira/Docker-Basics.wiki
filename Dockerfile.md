@@ -20,9 +20,8 @@ Step 3 : Build dockerfile to create image
 Step 4 : Run image to create container
 
 
+***
+
 
 COMMANDS
-: docker build 
-: docker build -t ImageName:Tag directoryOfDocekrfile
-
-: docker run image
+ **docker build , docker build -t ImageName:Tag directoryOfDocekrfile, docker run image**
