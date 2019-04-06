@@ -1,6 +1,7 @@
 ### :100: Images are the templates used to create docker containers.
 ## the commands are written on the image to create that container
 ### :100: Container is a running instance of an image
+### :100: Images are stored in a registry. i.e: dockerhub 
 
 1.docker images --help
 > usage of docker images command
