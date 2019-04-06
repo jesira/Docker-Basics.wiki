@@ -53,23 +53,37 @@
 
 ***
 
+16. docker ps
+> show all the running containers
+
+17. docker ps -a
+> show all the running and not running containers
+
+18. docker start **ContainerName/ID**
+> starts a specific container
+
+19. docker stop **ContainerName/ID**
+> stops a specific container
+
+20. docker pause **ContainerName/ID**
+> pauses a specific container
+
+21. docker unpause  **ContainerName/ID**
+> unpauses a specific container
+
+22. docker top ContainerName/ID
 
 
-: docker ps
+23. docker stats ContainerName/ID
 
-: docker start **ContainerName/ID**
-: docker stop **ContainerName/ID**
 
-: docker pause **ContainerName/ID**
-: docker unpause  **ContainerName/ID**
+24. docker attach ContainerName/ID
 
-: docker top ContainerName/ID
-: docker stats ContainerName/ID
 
-: docker attach ContainerName/ID
+25. docker kill ContainerName/ID
 
-: docker kill ContainerName/ID
-: docker rm ContainerName/ID
+
+26. docker rm ContainerName/ID
 
 
 
