@@ -1,8 +1,7 @@
-# Dockerfile : 
 ## :100:  A text file with instructions to build image
 ## :100: Automation of Docker Image Creation
 
-### How to create Dockerfile and How to build image from Dockerfile
+### How to create Dockerfile and How to build image from Dockerfile :+1: 
 
 
 
