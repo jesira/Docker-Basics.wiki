@@ -30,11 +30,11 @@
 9.docker pull **image-name** : **tagname**
 > pull image from dockerhub with tagname. i.e: version or anything that is specified
 
-10.docker run **image-name **
+10.docker run **image-name**
 
-11.docker rmi **image-name **
+11.docker rmi **image-name**
 
-12.docker rmi -f **image-name **
+12.docker rmi -f **image-name**
 
 
 
