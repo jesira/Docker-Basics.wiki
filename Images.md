@@ -3,6 +3,7 @@
 ### :100: Container is a running instance of an image
 ### :100: Images are stored in a registry. i.e: dockerhub 
 
+# Creating a container from an existing image :+1: 
 1.docker images --help
 > usage of docker images command
 
