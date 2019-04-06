@@ -2,14 +2,16 @@
 ## :100: Automation of Docker Image Creation
 
 ### How to create Dockerfile and How to build image from Dockerfile :+1: 
+**FROM**
+**RUN**
+**CMD**
+
+***
+From 
 
 
 
-
-FROM
-RUN
-CMD
-
+***
 
 Step 1 : Create a file named Dockerfile
 
