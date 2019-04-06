@@ -44,7 +44,7 @@
 >to remove an existing image
 
 12.docker rmi -f **image-name**
->to force remove an existing image
+>to force remove an existing image when the image has containers
 
 12.docker inspect **image-name|id**
 >to get all the information of the image
