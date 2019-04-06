@@ -40,23 +40,41 @@
 
 ### Open another terminal and write docker ps to see the running containers
 
-11.docker rmi **image-name**
+12.docker rmi **image-name**
 >to remove an existing image
 
-12.docker rmi -f **image-name**
+13.docker rmi -f **image-name**
 >to force remove an existing image when the image has containers
 
-12.docker inspect **image-name|id**
+14.docker inspect **image-name|id**
 >to get all the information of the image
 
+15.docker history **image-name|id**
+
+***
+
+
+
+: docker ps
+
+: docker start **ContainerName/ID**
+: docker stop **ContainerName/ID**
+
+: docker pause **ContainerName/ID**
+: docker unpause  **ContainerName/ID**
+
+: docker top ContainerName/ID
+: docker stats ContainerName/ID
+
+: docker attach ContainerName/ID
+
+: docker kill ContainerName/ID
+: docker rm ContainerName/ID
 
 
 
 
 -a = all , -f = filter , -q = quiet.
-
-
-
 
 
 
