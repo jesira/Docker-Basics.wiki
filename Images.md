@@ -36,6 +36,8 @@
 ### to run that container we need to write another command
 11.docker run --name **container-name** -it **image-name** bash(for opening the bash if it is ubuntu)
 
+### Open another terminal and write docker ps to see the running containers
+
 11.docker rmi **image-name**
 
 12.docker rmi -f **image-name**
