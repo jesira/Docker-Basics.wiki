@@ -1,5 +1,6 @@
-### _Images are the templates used to create docker containers_ :100: the commands are written on the image to create that container
-### _Container is a running instance of an image_
+### :100: Images are the templates used to create docker containers.
+## the commands are written on the image to create that container
+### :100: Container is a running instance of an image
 
 1.docker images --help
 > usage of docker images command
