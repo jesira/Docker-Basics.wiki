@@ -7,7 +7,7 @@
 **CMD**
 
 ***
-#Getting base image using FROM keyword. if we dont want to use a base image 
+###Getting base image using FROM keyword. if we dont want to use a base image 
 
 #then write 'FROM SCRATCH'
 
