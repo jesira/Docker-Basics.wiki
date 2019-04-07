@@ -7,11 +7,11 @@
 **CMD**
 
 ***
-###Getting base image using FROM keyword. if we don't want to use a base image 
+**Getting base image using FROM keyword.**
 
-#then write 'FROM SCRATCH'
+**if we don't want to use a base image then write 'FROM SCRATCH'**
 
-#'SCRATCH' is an empty image to build an image from scratch.
+**'SCRATCH' is an empty image to build an image from scratch.**
 
 FROM ubuntu
 
