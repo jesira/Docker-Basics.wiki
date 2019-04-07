@@ -15,7 +15,7 @@
 
 1.FROM ubuntu
 
-**Optional but best practice to write maintainer so that who wrote the file can be easily found :- **
+**Optional but best practice to write maintainer so that who wrote the file can be easily found: **
 
 2.MAINTAINER Jesira Sultana </jesiraruhi@yahoo.com>/
 
