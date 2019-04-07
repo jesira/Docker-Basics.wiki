@@ -13,21 +13,21 @@
 
 **'SCRATCH' is an empty image to build an image from scratch.**
 
-FROM ubuntu
+1.FROM ubuntu
 
-#Optional but best practice to write maintainer so that who wrote the file can be easily found
+**Optional but best practice to write maintainer so that who wrote the file can be easily found :- **
 
-MAINTAINER Jesira Sultana </jesiraruhi@yahoo.com>/
+2.MAINTAINER Jesira Sultana </jesiraruhi@yahoo.com>/
 
-#run command on the image
+**To run the command on the image**
 
-RUN apt-get update
+3.RUN apt-get update
 
-#run something on the command line during container creation 
+**To run something on the command line during container creation** 
 
-CMD ["echo","Hello!!!!!!!!!! from my first docker image"]
+4.CMD ["echo","Hello!!!!!!!!!! from my first docker image"]
 
-#The difference between RUN  and CMD is:- RUN gets executed during the building of the image .... Command given inside CMD will only be executed when you create a container out of the image.
+# The difference between RUN  and CMD is:- RUN gets executed during the building of the image .... Command given inside CMD will only be executed when you create a container out of the image.
 
  
 ***
