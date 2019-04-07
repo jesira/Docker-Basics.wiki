@@ -44,7 +44,8 @@ Step 4 : Run image to create a container
 ***
 
 
-COMMANDS
+# COMMANDS:-
+
 **docker build**
 
 **docker build -t  ImageName:Tag   directory-Of-Docekrfile**
