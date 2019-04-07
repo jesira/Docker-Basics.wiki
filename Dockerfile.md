@@ -7,22 +7,24 @@
 **CMD**
 
 ***
-###Getting base image using FROM keyword. if we dont want to use a base image 
+###Getting base image using FROM keyword. if we don't want to use a base image 
 
 #then write 'FROM SCRATCH'
 
 #'SCRATCH' is an empty image to build an image from scratch.
 
 FROM ubuntu
+
 #Optional but best practice to write maintainer so that who wrote the file can be easily found
 
-MAINTAINER Jesira Sultana <jesiraruhi@yahoo.com>
+MAINTAINER Jesira Sultana </jesiraruhi@yahoo.com>/
 
 #run command on the image
 
 RUN apt-get update
 
 #run something on the command line during container creation 
+
 CMD ["echo","Hello!!!!!!!!!! from my first docker image"]
 
 #The difference between RUN  and CMD is:- RUN gets executed during the building of the image .... Command given inside CMD will only be executed when you create a container out of the image.
@@ -34,9 +36,9 @@ Step 1 : Create a file named Dockerfile
 
 Step 2 : Add instructions in Dockerfile
 
-Step 3 : Build dockerfile to create image
+Step 3 : Build dockerfile to create an image
 
-Step 4 : Run image to create container
+Step 4 : Run image to create a container
 
 
 ***
